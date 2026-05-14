@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Pro",
+    "categoria": "Electronica",
+    "precio": 1200,
+    "stock": 15,
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "nombre": "Monitor 4K",
+    "categoria": "Electronica",
+    "precio": 400,
+    "stock": 8,
+    "disponible": true
+  }
+]
